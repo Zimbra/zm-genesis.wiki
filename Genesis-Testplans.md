@@ -61,7 +61,7 @@ This has the list of all the testcases that work with singlenode setup.
 * sanity of various services such as zmmailbox, zmproxyctl etc
 * Sanity of almost all the admin utilities available with FOSS build
 
-## 3. [conf/genesis/HA/UATmultinodefoss.txt](https://github.com/Zimbra/zm-genesis/blob/develop/conf/genesis/HA/UATsinglenodefoss.txt)
+## 3. [conf/genesis/HA/UATmultinodefoss.txt](https://github.com/Zimbra/zm-genesis/blob/develop/conf/genesis/HA/UATmultinodefoss.txt)
 
 This has the list of user acceptance tests. The same testplan can be run against a single node installation as part of acceptance testing.
 
